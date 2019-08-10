@@ -1,4 +1,4 @@
-Content-based symbolic music retrieval (CBSMR) Wiki
+# Content-based symbolic music retrieval (CBSMR) Wiki
 
 This wiki will overview the CBSMR system built to integrate with SIMSSADB as part of the ELVIS-project.
 
