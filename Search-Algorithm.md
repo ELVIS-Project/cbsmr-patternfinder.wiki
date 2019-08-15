@@ -9,3 +9,7 @@ This search method:
 * collapses all voices into a single line
 * finds all transpositions of a query
 * ignores rhythmic differences
+
+include picture examples
+
+include edge-case examples of weird searches
