@@ -4,7 +4,7 @@ The current deployment with `docker-compose` launches four services:
 * A Postgres database
 * A [gRPC](https://grpc.io/docs/) service written in golang that searches over indexed data
 
-![](https://github.com/ELVIS-Project/cbsmr-patternfinder/blob/master/docs/architecture.jpg)
+![](https://github.com/ELVIS-Project/cbsmr-patternfinder/blob/master/docs/architecture.svg?sanitize=true)
 
 Flask exposes two endpoints:
 * POST /index
