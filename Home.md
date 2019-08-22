@@ -6,6 +6,8 @@ This system will search a corpus of sheet music by its content using a written m
 
 New pieces can be added to the database of searchable scores. The intention is that this system will extend SIMSSADB by storing searchable indexed data and providing highlighted excerpts of the same pieces in SIMSSADB.
 
+A static webpage uses the Verovio Humdrum Viewer to write musical queries with music notation and send requests to the backend system.
+
 ### Dependencies
 We use [postgres](https://www.postgresql.org/) to store piece data, [golang](https://golang.org/) and [gRPC](https://grpc.io/) to implement a search microservice, a search algorithm written in C included as a [submodule](https://github.com/davidgarfinkle/helsinki-ttwi), and we service web requests with python and javascript.
 
