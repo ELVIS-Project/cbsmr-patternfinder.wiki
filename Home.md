@@ -6,7 +6,7 @@ This system will search a corpus of sheet music by its content using a written m
 
 New pieces can be added to the database of searchable scores. The intention is that this system will extend SIMSSADB by storing searchable indexed data and providing highlighted excerpts of the same pieces in SIMSSADB.
 
-A [Flask](https://github.com/pallets/flask) application implements the API, interacting with the [postgres](https://www.postgresql.org/) database and search micro-service to handle two primary functions: adding a piece and searching through pieces.
+A [Flask](https://github.com/pallets/flask) application implements the API, interacting with the [postgres](https://www.postgresql.org/) database and our search micro-service to handle two primary functions: adding a piece and searching through pieces.
 
 
 
