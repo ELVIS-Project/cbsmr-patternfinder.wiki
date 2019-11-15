@@ -15,10 +15,30 @@ Messages between Flask and the search micro service are sent using [protocol buf
 The definitions for these messages are found in the `proto/` subfolder, and the `Makefile` has targets for generating python and golang code from these protobuf definitions.
 
 # Search microservice
-Once the query has been received by the flask application, a search request is made to the dedicated Search micro-service, which loops through all pieces in its data store and makes an FFI call to a [music retrieval algorithm](https://ieeexplore.ieee.org/document/6012173) implemented in C. The results of each search are returned by the microservice to the Flask application, where they are sorted and filtered.
+The search [gRPC](https://grpc.io/) microservice is written in golang and has an internal database to store indexed, searchable data corresponding to pieces held in the Postgres database.
+The service accepts a `SearchRequest` protobuf message consisting of many `Note` protobuf messages. It then executes a search against all of the indexed data in the database by calling an algorithm through an FFI layer. 
+The algorithm performing this sequential search is written in C, hosted at https://github.com/davidgarfinkle/helsinki-ttwi. It is an implementation of the "Most Compact Partial Occurrence" algorithm described in the following paper, <https://www.computer.org/csdl/proceedings-article/icme/2011/06012173/12OmNrAMEPZ>
 
-(GRPC)
+This search algorithm:
+* considers only notes and ignores rests
+* considers notes as 2-dimensional points of pitch and rhythmic offset (measured in absolute # of quarter notes since the beginning of the piece)
+* collapses all voices into a single line
+* finds all transpositions of a query
+* ignores rhythmic differences
 
-indexing
+The search microservice sorts the Occurrences by:
+- length occurrence (prefer more notes found)
+- compactness (prefer less intervening notes)
+- piece ID (so that if there is a tie, each search returns the same order of results every time)
 
-highlighted excerpts
+The search microservice returns **all** results according to the above description, and returns `Occurrence` protobuf messages to the Flask application.
+
+# Flask application
+The Flask application:
+- exposes `POST /index`, `GET /search`, `GET /excerpt` (see `flask/app.py`)
+- filters `Occurrence`s using the query parameters in the `GET /search?` request (see `flask/occurrence.py)
+- extracts metadata from Postgres database (see `flask/response.py`)
+- extracts highlighted excerpts (see `flask/excerpt.py`)
+- renders HTML responses with [Jinja](https://jinja.palletsprojects.com/en/2.10.x/) and returned to the client.
+
+# Webclient
