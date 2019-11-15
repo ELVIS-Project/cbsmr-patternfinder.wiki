@@ -1,6 +1,6 @@
 The current deployment with `docker-compose` launches four services:
 * NGINX proxy server that forwards all requests to Flask over a socket
-* Flask, which exposes two endpoints
+* Flask, which exposes the API endpoints
 * A Postgres database
 * A [gRPC](https://grpc.io/docs/) service written in golang that searches over indexed data
 
