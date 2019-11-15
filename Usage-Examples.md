@@ -9,3 +9,8 @@ When you first load a page, the text editor will load with a default **kern temp
 You can start typing your notes below the template, and they will show up interactively on-screen:
 
 ![](https://github.com/ELVIS-Project/cbsmr-patternfinder/blob/master/docs/ss_vhv_query.png?sanitize=true)
+
+
+# Using filters
+
+There are three filters currently implemented to get a better handle on the returned occurrences.
