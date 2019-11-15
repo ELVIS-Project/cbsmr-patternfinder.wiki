@@ -32,7 +32,7 @@ The search microservice returns **all** results according to the above descripti
 # Flask application
 The Flask application:
 - exposes `POST /index`, `GET /search`, `GET /excerpt` (see `flask/app.py`)
-- filters `Occurrence`s using the query parameters in the `GET /search?` request (see `flask/occurrence.py)
+- filters `Occurrence`s using the query parameters in the `GET /search?` request (see `flask/occurrence.py`)
 - extracts metadata from Postgres database (see `flask/response.py`)
 - extracts highlighted excerpts (see `flask/excerpt.py`)
 - renders HTML responses with [Jinja](https://jinja.palletsprojects.com/en/2.10.x/) and returned to the client.
