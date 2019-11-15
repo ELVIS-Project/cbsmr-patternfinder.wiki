@@ -6,10 +6,6 @@ The current deployment with `docker-compose` launches four services:
 
 ![](https://github.com/ELVIS-Project/cbsmr-patternfinder/blob/master/docs/architecture.svg?sanitize=true)
 
-Flask exposes two endpoints:
-* POST /index
-* GET /search
-
 # Component communication
 Messages between Flask and the search micro service are sent using [protocol buffers](https://developers.google.com/protocol-buffers/).
 The definitions for these messages are found in the `proto/` subfolder, and the `Makefile` has targets for generating python and golang code from these protobuf definitions.
