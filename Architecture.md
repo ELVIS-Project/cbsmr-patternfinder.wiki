@@ -23,7 +23,7 @@ This search algorithm:
 * ignores rhythmic differences
 
 The search microservice sorts the Occurrences by:
-- length occurrence (prefer more notes found)
+- occurrence length (prefer more notes found)
 - compactness (prefer less intervening notes)
 - piece ID (so that if there is a tie, each search returns the same order of results every time)
 
