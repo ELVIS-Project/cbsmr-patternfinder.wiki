@@ -2,17 +2,13 @@
 
 This wiki will overview the CBSMR system built to integrate with SIMSSADB as part of the ELVIS-project.
 
-This system will search a corpus of sheet music by its content using a written musical query and return highlighted excerpts of the sheet music where the query was found.
+This system searches corpora of sheet music by musical query and returns highlighted excerpts of the sheet music where the query was found.
 
 New pieces can be added to the database of searchable scores. The intention is that this system will extend SIMSSADB by storing searchable indexed data and providing highlighted excerpts of the same pieces in SIMSSADB.
 
 A [Flask](https://github.com/pallets/flask) application implements the API, interacting with the [postgres](https://www.postgresql.org/) database and our search micro-service to handle two primary functions: adding a piece and searching through pieces.
 
-
-
-
-
-A static webpage uses the Verovio Humdrum Viewer to write musical queries with music notation and send requests to the backend system.
+A web client uses the Verovio Humdrum Viewer and Ace text editor to write musical queries in **kern notation and sends requests to the backend system.
 
 ### Dependencies
 We use [postgres](https://www.postgresql.org/) to store piece data, [golang](https://golang.org/) and [gRPC](https://grpc.io/) to implement a search microservice, a search algorithm written in C included as a [submodule](https://github.com/davidgarfinkle/helsinki-ttwi), and we service web requests with python and javascript.
