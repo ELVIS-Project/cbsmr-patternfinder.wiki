@@ -10,6 +10,7 @@ You can start typing your notes below the template, and they will show up intera
 
 ![](https://github.com/ELVIS-Project/cbsmr-patternfinder/blob/master/docs/ss_vhv_query.png?sanitize=true)
 
+:todo link the usage examples to the real service so people can use it and see the results
 
 # Using filters
 
