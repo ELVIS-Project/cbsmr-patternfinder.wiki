@@ -1,6 +1,3 @@
+# Entering a query
 
-
-
-include picture examples
-
-include edge-case examples of weird searches
+Music queries are submitted in **kern format using the text editor. To understand how to write **kern, check out their [guide](https://www.humdrum.org/guide/ch02/).
