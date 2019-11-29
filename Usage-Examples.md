@@ -14,4 +14,14 @@ Note: queries must be at least four notes long.
 
 # Using filters
 
-There are three filters currently implemented to get a better handle on the returned occurrences.
+There are three filters currently implemented that can expand or reduce your search results
+
+## Intervening Notes
+
+It's useful to think about the notes of a piece in a unique sorted order. We order notes from bottom to top, and then left to right. That way, we have some rudimentary measure of polyphonic texture.
+
+An "intervening note" filter will ignore occurrences if there is too much polyphonic activity happening within the occurrence.
+
+For example, here's an occurrence with one intervening note:
+
+![](https://github.com/ELVIS-Project/cbsmr-patternfinder/blob/master/docs/one_intervening_note.png?sanitize=true)
