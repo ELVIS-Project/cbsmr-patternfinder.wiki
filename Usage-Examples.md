@@ -2,6 +2,8 @@
 
 Music queries are submitted in **kern format using the text editor. To understand how to write **kern, check out their [guide](https://www.humdrum.org/guide/ch02/).
 
+Queries must be at least four notes long.
+
 When you first load a page, the text editor will load with a default **kern template.
 
 ![](https://github.com/ELVIS-Project/cbsmr-patternfinder/blob/master/docs/ss_vhv_empty.png?sanitize=true)
