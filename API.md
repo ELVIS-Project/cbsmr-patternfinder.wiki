@@ -1,3 +1,3 @@
-The system supports two main endpoints: `/index` to add a piece to the database, and `/search` to ask a symbolic-music query. The server is implemented in python with [Flask](http://flask.palletsprojects.com/en/1.1.x/).
+The system has an OpenAPI 3.0 specification implemented in python with [Flask](http://flask.palletsprojects.com/en/1.1.x/).
 
-To view the API documentation, vist [https://davidgarfinkle.github.io/](https://davidgarfinkle.github.io/)
+To view the API documentation, vist [https://elvis-project.github.io/cbsmr-patternfinder/openapi.html](https://elvis-project.github.io/cbsmr-patternfinder/openapi.html)
