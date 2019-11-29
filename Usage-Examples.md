@@ -22,6 +22,6 @@ It's useful to think about the notes of a piece in a unique sorted order. We ord
 
 An "intervening note" filter will ignore occurrences if there is too much polyphonic activity happening within the occurrence.
 
-For example, here's an occurrence with one intervening note:
+For example, here's an occurrence with one intervening note, namely the passing B in the alto voice:
 
 ![](https://github.com/ELVIS-Project/cbsmr-patternfinder/blob/master/docs/one_intervening_note.png?sanitize=true)
