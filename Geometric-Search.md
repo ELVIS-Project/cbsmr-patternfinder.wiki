@@ -2,7 +2,7 @@ The search algorithm thinks of notes as two-dimensional points, where the X axis
 
 ![](https://github.com/ELVIS-Project/cbsmr-patternfinder/blob/master/docs/point_set_representation.png?sanitize=true)
 
-Then, the algorithm finds an *occurrence* of your query if the 2-D notes representing your musical query can be translated up or down and/or stretched in or out, so that they line up with the 2-D points in the database.
+Then, the algorithm finds an *occurrence* of your query if the 2-D notes representing your musical query can be translated up or down and/or stretched in or out, so that they line up with the 2-D points in the database. This means that duration is ignored when finding occurrences. The only effect a note's duration has is to delay the offset of a subsequent note.
 
 For example, check out the query on the right hand side and its five variants:
 
