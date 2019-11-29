@@ -2,4 +2,4 @@ The search algorithm thinks of notes as two-dimensional points, where the X axis
 
 ![](https://github.com/ELVIS-Project/cbsmr-patternfinder/blob/master/docs/point_set_representation.png?sanitize=true)
 
-Then, the algorithm finds an *occurrence* of your query if the 2-D notes representing your musical query can be translated up or down and/or stretched in or out, so that they line up with some 2-D points in the database.
+Then, the algorithm finds an *occurrence* of your query if the 2-D notes representing your musical query can be translated up or down and/or stretched in or out, so that they line up with the 2-D points in the database.
