@@ -32,6 +32,8 @@ For a second example, consider a query of three parallel fifths over the bach ch
 
 However, if we relax our constraint and allow a bit of polyphonic texture, we'll get to see some occurrences:
 
+![](https://github.com/ELVIS-Project/cbsmr-patternfinder/blob/master/docs/bach_parallel_fifth_filters.png?sanitize=true)
+
 ![](https://github.com/ELVIS-Project/cbsmr-patternfinder/blob/master/docs/bach_parallel_fifths_first_occ.png?sanitize=true)
 
 
