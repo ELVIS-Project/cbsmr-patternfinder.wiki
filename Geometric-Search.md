@@ -1,3 +1,3 @@
-The search algorithm thinks of notes as two-dimensional points.
+The search algorithm thinks of notes as two-dimensional points, where the X axis is a note's [offset](https://web.mit.edu/music21/doc/moduleReference/moduleBase.html?highlight=offset#music21.base.Music21Object.offset) (measured in [quater notes](https://web.mit.edu/music21/doc/moduleReference/moduleDuration.html)) and the Y axis a note's chromatic pitch.
 
 ![](https://github.com/ELVIS-Project/cbsmr-patternfinder/blob/master/docs/point_set_representation.png?sanitize=true)
