@@ -3,3 +3,9 @@ The search algorithm thinks of notes as two-dimensional points, where the X axis
 ![](https://github.com/ELVIS-Project/cbsmr-patternfinder/blob/master/docs/point_set_representation.png?sanitize=true)
 
 Then, the algorithm finds an *occurrence* of your query if the 2-D notes representing your musical query can be translated up or down and/or stretched in or out, so that they line up with the 2-D points in the database.
+
+For example, check out the query on the right hand side and its six variants (including the original):
+
+![](https://github.com/ELVIS-Project/cbsmr-patternfinder/blob/master/docs/lemstrom_query_examples.png?sanitize=true)
+
+The search algorithm will find anything like the bottom right corner: notes are missing, and the rhythm is warped. You can then use the filters to refine what you're looking for.
