@@ -37,4 +37,6 @@ However, if we relax our constraint and allow a bit of polyphonic texture, we'll
 ![](https://github.com/ELVIS-Project/cbsmr-patternfinder/blob/master/docs/bach_parallel_fifths_first_occ.png?sanitize=true)
 
 
-##
+## Inexact Matches
+
+## Transpositions
