@@ -25,3 +25,14 @@ An "intervening note" filter will ignore occurrences if there is too much polyph
 For example, here's an occurrence with one intervening note, namely the passing B in the alto voice:
 
 ![](https://github.com/ELVIS-Project/cbsmr-patternfinder/blob/master/docs/one_intervening_note.png?sanitize=true)
+
+For a second example, consider a query of three parallel fifths over the bach chorales. Notice there are no occurrences with a filter of 0 intervening notes.
+
+![](https://github.com/ELVIS-Project/cbsmr-patternfinder/blob/master/docs/bach_parallel_fifths.png?sanitize=true)
+
+However, if we relax our constraint and allow a bit of polyphonic texture, we'll get to see some occurrences:
+
+![](https://github.com/ELVIS-Project/cbsmr-patternfinder/blob/master/docs/bach_parallel_fifths_first_occ.png?sanitize=true)
+
+
+##
