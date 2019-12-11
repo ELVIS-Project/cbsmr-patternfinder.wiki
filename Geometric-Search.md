@@ -10,7 +10,7 @@ For example, check out the queries on the right hand side:
 
 Each query is found in the piece on the left hand side, with the occurrence outlined by purple arrows.
 
-The six queries arise from transformations on a single model: first, we remove one note; then, we augment the rhythm; then we augment the rhythm and remove a note; then we warp the rhythm; then we warp the rhythm and remove a note.
+The six queries arise from transformations on a single model (A): first, we remove one note (B); then, we augment the rhythm (C); then we augment the rhythm and remove a note (D); then we warp the rhythm (E); then we warp the rhythm and remove a note (F).
 Notice that, even though the final note of the queries (right hand side) doesn't have the same duration as the final note in the matched occurrence (left hand side), it will still find an occurrence because notes are 2-dimensional objects: duration is ignored.
 
 The search algorithm will find anything like the bottom right corner: notes are missing, and the rhythm is warped. Also, chromatic transpositions are allowed too. You can then use the filters to refine what you're looking for.
