@@ -21,7 +21,9 @@ There are three filters currently implemented that can expand or reduce your sea
 By default, only occurrences of the same chromatic pitch will match our query.
 We can expand the transposition filter to find occurrences that are chromatically transposed.
 
-For example,
+For example, consider:
+
+[![](https://github.com/ELVIS-Project/cbsmr-patternfinder/blob/master/docs/one_intervening_note.png?sanitize=true](https://symure.elvisproject.ca/search?query=**kern%0D%0A*clefG2%0D%0A*k%5B%5D%0D%0A%3D-%0D%0A4c+e%0D%0A4d%0D%0A4B+4f%0D%0A4e&rpp=5&page=0&tnps=0%2C0&intervening=0%2C5&inexact=0%2C0&collection=3)
 
 ## Intervening Notes
 
