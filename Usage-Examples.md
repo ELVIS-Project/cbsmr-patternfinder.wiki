@@ -34,9 +34,9 @@ If we bump up the transposition filter, we can find a new occurrence transposed 
 
 ## Intervening Notes
 
-It's useful to think about the notes of a piece in a unique sorted order. We order notes from bottom to top, and then left to right. That way, we have some rudimentary measure of polyphonic texture.
+Sometimes, we do find all of our query, but there are some extra notes in the score obscuring what we're looking for.
 
-An "intervening note" filter will ignore occurrences if there is too much polyphonic activity happening within the occurrence.
+An "intervening note" filter will ignore occurrences with too noise obscuring our query.
 
 For example, here's an occurrence with one intervening note, namely the passing B in the alto voice:
 
@@ -46,7 +46,7 @@ For a second example, consider a query of three parallel fifths over the bach ch
 
 ![](https://github.com/ELVIS-Project/cbsmr-patternfinder/blob/master/docs/bach_parallel_fifths.png?sanitize=true)
 
-However, if we relax our constraint and allow a bit of polyphonic texture, we'll get to see some occurrences:
+However, if we relax our constraint and allow a bit of polyphonic texture, we'll get to see some parallel fifths:
 
 ![](https://github.com/ELVIS-Project/cbsmr-patternfinder/blob/master/docs/filters_8intervening.png?sanitize=true)
 
@@ -55,3 +55,4 @@ However, if we relax our constraint and allow a bit of polyphonic texture, we'll
 
 ## Inexact Matches
 
+Sometimes, we find only a partial match of the query; some of the pitch content is there, but not all of it. This filter controls for how many notes we want to find.
