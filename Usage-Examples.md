@@ -4,7 +4,7 @@ Music queries are submitted in **kern format using the text editor. To understan
 
 When you first load a page, the text editor will load with a default **kern template.
 
-[![](https://github.com/ELVIS-Project/cbsmr-patternfinder/blob/master/docs/ss_vhv_empty.png?sanitize=true)](https://symure.elvisproject.ca/search)
+[![](https://github.com/ELVIS-Project/cbsmr-patternfinder/blob/master/docs/ss_vhv_empty.png?sanitize=true)](https://symure.elvisproject.ca/)
 
 You can start typing your notes below the template, and they will show up interactively on-screen:
 
