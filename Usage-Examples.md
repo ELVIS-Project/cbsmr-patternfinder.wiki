@@ -25,6 +25,13 @@ For example, consider:
 
 [![](https://github.com/ELVIS-Project/cbsmr-patternfinder/blob/master/docs/transposition_example_1.jpg?sanitize=true)](https://symure.elvisproject.ca/search?query=**kern%0D%0A*clefG2%0D%0A*k%5B%5D%0D%0A%3D-%0D%0A4c+e%0D%0A4d%0D%0A4B+4f%0D%0A4e&rpp=5&page=0&tnps=0%2C0&intervening=0%2C5&inexact=0%2C0&collection=3)
 
+The occurrence seen above corresponds to the exact chromatic pitches of our query.
+
+If we bump up the transposition filter, we can find a new occurrence transposed upwards by 5 semitones:
+
+[![](https://github.com/ELVIS-Project/cbsmr-patternfinder/blob/master/docs/transposition_example_2.jpg?sanitize=true)](https://symure.elvisproject.ca/search?query=**kern%0D%0A*clefG2%0D%0A*k%5B%5D%0D%0A%3D-%0D%0A4c+e%0D%0A4d%0D%0A4B+4f%0D%0A4e&rpp=5&page=0&tnps=0%2C12&intervening=0%2C5&inexact=0%2C0&collection=3)
+
+
 ## Intervening Notes
 
 It's useful to think about the notes of a piece in a unique sorted order. We order notes from bottom to top, and then left to right. That way, we have some rudimentary measure of polyphonic texture.
