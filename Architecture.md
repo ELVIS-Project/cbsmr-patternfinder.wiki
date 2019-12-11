@@ -39,7 +39,7 @@ The Flask application:
 
 # Webclient
 
-- Implements the client-side of the OpenAPI 3.0 spec
+- Implements the client-side of the [OpenAPI 3.0 spec](https://elvis-project.github.io/cbsmr-patternfinder/openapi.html)
 - performs queries by writing **kern in a text editor
 - not asynchronous; submits a new form on every request
 - basic pagination
