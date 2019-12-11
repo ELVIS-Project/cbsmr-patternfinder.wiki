@@ -38,3 +38,8 @@ The Flask application:
 - renders HTML responses with [Jinja](https://jinja.palletsprojects.com/en/2.10.x/) and returned to the client.
 
 # Webclient
+
+- Implements the client-side of the OpenAPI 3.0 spec
+- performs queries by writing **kern in a text editor
+- not asynchronous; submits a new form on every request
+- basic pagination
