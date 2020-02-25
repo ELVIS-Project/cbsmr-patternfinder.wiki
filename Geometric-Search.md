@@ -6,8 +6,20 @@ For example, an excerpt from Schubert's *Der Leiermann* is shown first in sheet 
 
 ![](https://github.com/ELVIS-Project/cbsmr-patternfinder/blob/master/docs/geometric_search/leiermann.pointset.png?sanitize=true)
 
+Now consider "Query A", a monophonic line we'd like to investigate.
 
-Then, the algorithm finds an *occurrence* of your query if the 2-D notes representing your musical query can be translated up or down and/or stretched in or out, so that they line up with the 2-D points in the database. This means that duration is ignored when finding occurrences. The only effect a note's duration has is to delay the offset of a subsequent note.
+![](https://github.com/ELVIS-Project/cbsmr-patternfinder/blob/master/docs/geometric_search/lemstrom_query_a.png?sanitize=true)
+
+As a pointset, it looks like this:
+
+![](https://github.com/ELVIS-Project/cbsmr-patternfinder/blob/master/docs/geometric_search/lemstrom_query_a.pointset.png?sanitize=true)
+
+The search algorithm will find an *occurrence* of Query A where the 2-D pointset can be translated up / down or stretched in / out, so that the Query A pointset lines up in the *Der Leiermann* pointset.
+
+![](https://github.com/ELVIS-Project/cbsmr-patternfinder/blob/master/docs/geometric_search/query_a_on_leiermann.pointset.edited.png?sanitize=true)
+
+Because these pointsets are only two-dimensional, the duration of the query is ignored when finding occurrences. The only effect a note's duration has is to delay the offset of a subsequent note.
+
 
 For example, check out the queries on the right hand side:
 
